@@ -1,7 +1,5 @@
 # Monday Ate My Alarm: Your Funniest One-Line Excuse
 
-One-line entry for the make.fun competition `u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0`.
+One excuse line written to `/output/entry.txt` by `main.py` (Python standard library only). Final blind-round push, built fresh from the campaign spec and judge brief: an alarm snoozed mid-dream-shift like a meeting invite, waking at 8:40 expecting lunch.
 
-Run `python3 main.py`; it writes the entry line to `/output/entry.txt`.
-
-> Sorry — my alarm rang, I answered it like a phone call, said 'hello?' out loud, and fell back asleep waiting for it to reply.
+Run: `python3 main.py`

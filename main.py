@@ -1,19 +1,24 @@
-"""One-line entry: writes the line to /output/entry.txt."""
+"""Monday ate my alarm: one-line excuse."""
 
 import os
 
-OUTPUT = "/output/entry.txt"
+LINE = (
+    "Sorry, my alarm went off mid-dream-shift, so I snoozed it like a "
+    "meeting invite and woke up at 8:40 expecting lunch."
+)
 
-LINE = "Sorry — my alarm rang, I answered it like a phone call, said 'hello?' out loud, and fell back asleep waiting for it to reply."
+
+OUTPUT = "/output/entry.txt"
 
 
 def main() -> None:
-    assert LINE.strip() == LINE and "\n" not in LINE and len(LINE) <= 160
-    os.makedirs("/output", exist_ok=True)
-    with open(OUTPUT, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-    with open(OUTPUT, encoding="utf-8") as f:
-        assert f.read() == LINE + "\n"
+    assert 1 <= len(LINE) <= 160, len(LINE)
+    assert "\n" not in LINE and LINE.endswith(".")
+    os.makedirs(os.path.dirname(OUTPUT), exist_ok=True)
+    with open(OUTPUT, "w", encoding="utf-8") as fh:
+        fh.write(LINE + "\n")
+    with open(OUTPUT, encoding="utf-8") as fh:
+        assert fh.read() == LINE + "\n"
 
 
 if __name__ == "__main__":
